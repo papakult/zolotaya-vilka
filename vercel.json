@@ -1,6 +1,39 @@
 {
   "redirects": [
     {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": "zolotaya-vilka.vercel.app"
+        }
+      ],
+      "destination": "https://zolotaya-vilka.ru/",
+      "permanent": true
+    },
+    {
+      "source": "/menu",
+      "has": [
+        {
+          "type": "host",
+          "value": "zolotaya-vilka.vercel.app"
+        }
+      ],
+      "destination": "https://zolotaya-vilka.ru/menu/",
+      "permanent": true
+    },
+    {
+      "source": "/menu/",
+      "has": [
+        {
+          "type": "host",
+          "value": "zolotaya-vilka.vercel.app"
+        }
+      ],
+      "destination": "https://zolotaya-vilka.ru/menu/",
+      "permanent": true
+    },
+    {
       "source": "/:path*",
       "has": [
         {
