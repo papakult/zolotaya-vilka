@@ -1,0 +1,15 @@
+{
+  "redirects": [
+    {
+      "source": "/:path*",
+      "has": [
+        {
+          "type": "host",
+          "value": "zolotaya-vilka.vercel.app"
+        }
+      ],
+      "destination": "https://zolotaya-vilka.ru/:path*",
+      "permanent": true
+    }
+  ]
+}
