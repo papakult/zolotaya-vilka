@@ -34,6 +34,50 @@
       "permanent": true
     },
     {
+      "source": "/privacy/",
+      "has": [
+        {
+          "type": "host",
+          "value": "zolotaya-vilka.vercel.app"
+        }
+      ],
+      "destination": "https://zolotaya-vilka.ru/privacy/",
+      "permanent": true
+    },
+    {
+      "source": "/cookies/",
+      "has": [
+        {
+          "type": "host",
+          "value": "zolotaya-vilka.vercel.app"
+        }
+      ],
+      "destination": "https://zolotaya-vilka.ru/cookies/",
+      "permanent": true
+    },
+    {
+      "source": "/consent/",
+      "has": [
+        {
+          "type": "host",
+          "value": "zolotaya-vilka.vercel.app"
+        }
+      ],
+      "destination": "https://zolotaya-vilka.ru/consent/",
+      "permanent": true
+    },
+    {
+      "source": "/:path+/",
+      "has": [
+        {
+          "type": "host",
+          "value": "zolotaya-vilka.vercel.app"
+        }
+      ],
+      "destination": "https://zolotaya-vilka.ru/:path/",
+      "permanent": true
+    },
+    {
       "source": "/:path*",
       "has": [
         {
